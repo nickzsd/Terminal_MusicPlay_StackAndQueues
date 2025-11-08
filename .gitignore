@@ -1,0 +1,26 @@
+# IDEs e Editores
+/.vscode
+/.vs
+.vs/
+
+# Builds e Compilação
+build/
+**/build/
+Debug/
+**/Debug/
+Release/
+**/Release/
+x64/
+x86/
+
+# Executáveis
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+
+# Arquivos temporários
+*.tmp
+*.temp
+*~
